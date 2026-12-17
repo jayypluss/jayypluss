@@ -10,7 +10,7 @@
 
 <!-- src/template/contact.liquid -->
 
-$\color{#a960ff}{\Huge\textsf{\color{#ff64da}Portfolio}\ \bullet\ \color{#ff64da}LinkedIn}}$
+<h3><a href="https://jayypluss.com/">Portfolio</a> • <a href="https://linkedin.com/in/jonathanfk">LinkedIn</a></h3>
 
 <!-- src/template/content.liquid -->
 
