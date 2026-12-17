@@ -10,8 +10,7 @@
 
 <!-- src/template/contact.liquid -->
 
-$\color{#a960ff}{\Huge\textsf{\href{https://jayypluss.com/}{\color{#ff64da}Portfolio}\ \bullet\ \href{https://linkedin.com/in/jonathanfk}{\color{#ff64da}LinkedIn}}}$
-
+$\color{#a960ff}{\Huge\textsf{\color{#ff64da}Portfolio}\ \bullet\ \color{#ff64da}LinkedIn}}$
 
 <!-- src/template/content.liquid -->
 
