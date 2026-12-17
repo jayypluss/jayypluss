@@ -10,11 +10,11 @@
 
 <!-- src/template/contact.liquid -->
 
-<h2>
+<h3>
 <a href="https://jayypluss.com/">Portfolio</a>
 •
 <a href="https://linkedin.com/in/jonathanfk">LinkedIn</a>
-</h2>
+</h3>
 <br>
 <br>
 
