@@ -9,17 +9,23 @@
 
 <!-- src/template/contact.liquid -->
 
-[LinkedIn](https://www.linkedin.com/in/jonathanfk) • [Portfolio](https://jayypluss.com/)
+<h3>
+<a href="https://jayypluss.com/">Portfolio</a>
+•
+<a href="https://linkedin.com/in/jonathanfk">LinkedIn</a>
+</h3>
+<br>
+<br>
 
 
 <!-- src/template/content.liquid -->
 
-<div align="center">
-
 | React | TypeScript | JavaScript | React Native | BabylonJS | Godot |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+<br>
 
-</div>
+<sub>Organization repos are excluded from the stats</sub>
+<br>
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs?username=jayypluss&langs_count=5&theme=jolly" alt="Top Languages"/>
 <br>
