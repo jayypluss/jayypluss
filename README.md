@@ -10,11 +10,7 @@
 
 <!-- src/template/contact.liquid -->
 
-<div style="font-size: 1.75rem; text-decoration: none; color: #a960ff">
-    <a style="color: #ff64da" href="https://jayypluss.com/">Portfolio</a>
-    •
-    <a style="color: #ff64da" href="https://linkedin.com/in/jonathanfk">LinkedIn</a>
-</div>
+$\color{#a960ff}{\Huge\textsf{\href{https://jayypluss.com/}{\color{#ff64da}Portfolio}\ \bullet\ \href{https://linkedin.com/in/jonathanfk}{\color{#ff64da}LinkedIn}}}$
 
 
 <!-- src/template/content.liquid -->
