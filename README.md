@@ -11,6 +11,9 @@
 <!-- src/template/contact.liquid -->
 
 <h3><a href="https://jayypluss.com/">Portfolio</a> • <a href="https://linkedin.com/in/jonathanfk">LinkedIn</a></h3>
+<br>
+<br>
+
 
 <!-- src/template/content.liquid -->
 
@@ -18,6 +21,8 @@
 
 | React | TypeScript | JavaScript | React Native | BabylonJS | Godot |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+<br>
+<br>
 
 </div>
 
