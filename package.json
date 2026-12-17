@@ -4,19 +4,18 @@
   "description": "<!--\r **jayypluss/jayypluss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.",
   "main": "index.js",
   "scripts": {
-    "start": "ts-node ./src/app.ts"
+    "start": "tsx ./src/app.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^20.6.3",
-    "ts-node": "^10.9.1",
-    "typescript": "^5.2.2"
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
-    "fs": "^0.0.1-security",
-    "liquidjs": "^10.9.2",
+    "liquidjs": "^10.31.0",
     "path": "^0.12.7"
   }
 }

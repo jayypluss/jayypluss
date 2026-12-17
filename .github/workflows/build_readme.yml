@@ -14,18 +14,14 @@ jobs:
       - name: Trigger event
         run: echo "Triggered by ${{ github.event_name }}"
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: Install dependencies
         run: |
           npm install
       - name: Build source
         env:
-          TOKEN: ${{ secrets.TOKEN }}
           REPO: ${{ github.repository_owner }}
           USERNAME: ${{ github.repository_owner }}
-          MEDIUM_ID: ${{ vars.MEDIUM_ID }}
-          DEVTO_ID: ${{ vars.DEVTO_ID }}
-          DOLBYIO_ID: ${{ vars.DOLBYIO_ID }}
         run: |
           npm start
       - name: Check for changes
@@ -36,9 +32,6 @@ jobs:
             echo "README_CHANGED=1" >> "$GITHUB_ENV"
             git diff
           fi
-      - uses: athul/waka-readme@master
-        with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
       - name: Commit change
         if: env.README_CHANGED != 0
         run: |-
