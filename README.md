@@ -23,7 +23,6 @@
 | React | TypeScript | JavaScript | React Native | BabylonJS | Godot |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 <br>
-<br>
 
 <sub>Organization repos are excluded from the stats</sub>
 <br>
