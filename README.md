@@ -5,11 +5,16 @@
 
 ![header-image](https://capsule-render.vercel.app/api?type=waving&color=0:FF79C6,100:8f42fd&text=Hey!%20Jay%20here...&animation=fadeIn&fontSize=48&fontAlignY=40&height=200&fontColor=F8F0FF)
 <br>
+<br>
 
 
 <!-- src/template/contact.liquid -->
 
-[LinkedIn](https://www.linkedin.com/in/jonathanfk) • [Portfolio](https://jayypluss.com/)
+<div style="font-size: 1.75rem; text-decoration: none; color: #a960ff">
+    <a style="color: #ff64da" href="https://jayypluss.com/">Portfolio</a>
+    |
+    <a style="color: #ff64da" href="https://linkedin.com/in/jonathanfk">LinkedIn</a>
+</div>
 
 
 <!-- src/template/content.liquid -->
